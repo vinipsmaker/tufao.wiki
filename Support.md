@@ -16,6 +16,4 @@ Reference manuals are good when you already know how the library works, but awfu
 
 # Support
 
-Do you have any question, proposal or just wanna talk? Subscribe to the [mailing list](http://groups.google.com/group/tufao).
-
-The project also has an IRC channel on freenode (#tufao).
+Do you have any question, proposal or just wanna talk? [Contact us](Contact)!
