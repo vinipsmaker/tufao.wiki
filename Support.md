@@ -2,7 +2,9 @@
 
 ## Reference
 
-There is a downloadable reference manual in _downloads_ section. The package contains the documentation in three different formats (pdf, html and Qt's qch).
+An [online version of the documentation](http://vinipsmaker.github.com/tufao/) is available.
+
+The project API is fully documented in source code using [Doxygen](http://www.stack.nl/~dimitri/doxygen/) [syntax](http://www.stack.nl/~dimitri/doxygen/docblocks.html).
 
 ## Tutorials
 
