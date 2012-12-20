@@ -3,4 +3,4 @@ The following projects are using Tufão:
   * [Origin](https://www.origin.com/) client uses the WebSocket implementation from Tufão
   * [BlowThemAll](https://code.google.com/p/blowthemall/) game will use Tufão for all network code
 
-If you have a project using Tufão and want it to be added to this list, let us know.
+If you have a project using Tufão and want it to be added to this list, [let us know](Contact).
