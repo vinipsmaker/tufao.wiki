@@ -4,4 +4,3 @@ Currently, the main branches are:
 
 * _master_: It holds the main development focus of Tufão. The current focus is version 1.x, so there won't be any work 0.x-related going to this branch.
 * _0.x_: It holds all the future work of the 0.x versions
-* _1.0_: This branch will be deleted once is merged with master.
