@@ -1,5 +1,5 @@
 You can help Tufão in a variety of ways:
-  * If you find a bug (build issues, compilation warnings, incorrect behaviour, non-conformance to some standard, ...), issue a bug in the tracker
+  * If you find a bug (build issues, compilation warnings, incorrect behaviour, non-conformance to some standard, ...), [issue a bug](https://github.com/vinipsmaker/tufao/issues/new) in the [tracker](https://github.com/vinipsmaker/tufao/issues)
   * Want a new feature that you find important? [Tell us](Contact)
   * You were using Tufão and you felt that the documentation is not good enough? [Let us know](Contact) and it'll be updated!
   * Did you have fun using Tufão? Write a blog post about it! Spread the project!
