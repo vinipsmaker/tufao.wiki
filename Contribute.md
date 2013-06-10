@@ -5,6 +5,7 @@ You can help Tufão in a variety of ways:
   * Did you have fun using Tufão? Write a blog post about it! Spread the project!
   * Do you want to help new users? Enter in the [mailing list](Contact) and answer their questions.
   * Did you make a modification to Tufão and think its worth to go upstream?
-   * Send a [pull request](http://archlinux.me/dusty/2012/03/18/contributing-to-git-projects-on-github/)
-   * Send the patch to the [mailing list](Contact) (tip: use the command _git format-patch_ to generate the patches)
+    * Send a [pull request](http://archlinux.me/dusty/2012/03/18/contributing-to-git-projects-on-github/)
+    * Send the patch to the [mailing list](Contact) (tip: use the command _git format-patch_ to generate the patches)
+    * You can find more info in the [HACKING.md](https://github.com/vinipsmaker/tufao/blob/master/HACKING.md) file
   * None of the previous alternatives? [Hire me](https://about.me/vinipsmaker)! ;-)
