@@ -10,10 +10,10 @@ For the remaining info, it's really good to have them available online and easil
 
 Here are some interesting pages:
 
- * [Contact](Contact)
- * [Contribute](Contribute)
- * [Projects using Tufão](Projects-using-Tufão)
- * [Related](Related)
- * [Repository](Repository)
- * [Roadmap](Roadmap)
- * [Support](Support)
+ * [Contact](wiki/Contact)
+ * [Contribute](wiki/Contribute)
+ * [Projects using Tufão](wiki/Projects-using-Tufão)
+ * [Related](wiki/Related)
+ * [Repository](wiki/Repository)
+ * [Roadmap](wiki/Roadmap)
+ * [Support](wiki/Support)
