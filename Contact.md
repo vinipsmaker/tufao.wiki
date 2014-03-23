@@ -14,6 +14,8 @@ The [irc channel](irc://irc.freenode.net/#tufao) on [freenode](https://freenode.
 
 If you don't want to install any IRC program on your PC, just use [kiwiirc](https://kiwiirc.com/client/chat.freenode.net/#tufao).
 
+Remember that just because dude is online, it doesn't mean dude is actively checking the channel's messages. Post your comment there and stay connected to the channel until dude is able to respond to your comments.
+
 If you're planning to use IRC extensively, we recommend you to use an IRC bouncer (such as [ZNC](http://wiki.znc.in/index.php/ZNC)) opposed to painful IRC logs. In fact, there is no official IRC log for the Tufão project and you should use the mailing list if you want to be sure that the message will reach all developers.
 
 # GitHub issues
