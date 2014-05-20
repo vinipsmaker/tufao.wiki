@@ -8,4 +8,5 @@ You can help Tufão in a variety of ways:
     * Send a [pull request](http://archlinux.me/dusty/2012/03/18/contributing-to-git-projects-on-github/)
     * Send the patch to the [mailing list](Contact) (tip: use the command _git format-patch_ to generate the patches)
     * You can find more info in the [HACKING.md](https://github.com/vinipsmaker/tufao/blob/master/HACKING.md) file
+  * [Flattr me](https://flattr.com/submit/auto?user_id=vinipsmaker&url=https%3A%2F%2Fgithub.com%2Fvinipsmker%2Ftufao)
   * None of the previous alternatives? [Hire me](https://about.me/vinipsmaker)! ;-)
