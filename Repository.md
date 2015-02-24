@@ -2,5 +2,6 @@ The purpose of this page is to explain the structure of the VCS development repo
 
 Currently, the main branches are:
 
-* _master_: It holds the main development focus of Tufão. The current focus is version 1.x, so there won't be any work 0.x-related going to this branch.
-* _0.x_: It holds all the future work of the 0.x versions
+* `master`: It holds the main development focus of Tufão. The current focus is version 2.x.
+* `1.x`: It holds all the future work of the 1.x versions.
+* `0.x`: It holds all the future work of the 0.x versions.
