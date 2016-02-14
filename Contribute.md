@@ -9,5 +9,5 @@ You can help Tufão in a variety of ways:
     * Send the patch to the [mailing list](Contact) (tip: use the command _git format-patch_ to generate the patches)
     * You can find more info in the [HACKING.md](https://github.com/vinipsmaker/tufao/blob/master/HACKING.md) file
   * [Flattr me](https://flattr.com/submit/auto?user_id=vinipsmaker&url=https%3A%2F%2Fgithub.com%2Fvinipsmker%2Ftufao)
-  * Buy a [Tufão mug](http://www.zazzle.com/tufao_mug_20_oz_large_ceramic_coffee_mug-183350918327069453) or a [Tufão button](http://www.zazzle.com/tufao_button-145753730023681135)
+  * Buy a [Tufão mug](http://www.zazzle.com/tufao_mug_20_oz_large_ceramic_coffee_mug-183350918327069453) or a [Tufão button](http://www.zazzle.com/tufao_button-145753730023681135) or a [Tufão T-shirt](http://www.zazzle.com/tufao_t_shirt-235431663958968546)
   * None of the previous alternatives? [Hire me](https://about.me/vinipsmaker)! ;-)
